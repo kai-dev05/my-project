@@ -4,8 +4,7 @@ Some description
 
 ## Sub-header
 
-Some more texts here...
-
+Some more texts her
 ## Updates going on here
 
 Coming soon!
